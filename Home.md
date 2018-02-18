@@ -17,5 +17,5 @@
 
 
 * Although its a single project but producer and consumer are not communicating with each other.
-* They use kafka to publish and subscribe the HTTP Events
-*
+* They use kafka to publish and subscribe the HTTP Events.
+* threshold has been set to high as 0.95 just to see the alert variation. this is needed bcz of randomization in the simulation of 500 and 200 events both events generated almost equally. which will always make the ration in higher decimal values. using higher threshold we avoid this issue and are able to see alerts getting trigger in proper variation.
